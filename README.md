@@ -1,4 +1,4 @@
-# LBO Model
+# Leveraged Buyout & Investor Returns Model
 
 I built this as a self-directed portfolio project to test how leverage, cash generation, and the exit assumptions affect sponsor returns. The workbook is a **simulation of a hypothetical take-private** using PayPal's historical FY2022 financial data. The transaction terms and FY2023–FY2027 operating forecast are illustrative.
 
